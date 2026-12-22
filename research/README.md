@@ -12,7 +12,7 @@
 
 ### 추가 검토 후보
 
-Suzerain, Citizen Sleeper, Disco Elysium, Roadwarden, Football Manager: 선택과 결과, 인물의 내면, 세계의 독립적 움직임 등. 벤치에서 발롱까지, 80억분의 1, 어나더 레드: 개인 게임 제작과 시스템 설계의 관심 계기.
+서울 2033, Suzerain, Citizen Sleeper, Disco Elysium, Roadwarden, Football Manager: 텍스트 기반 생존·조건부 선택지(가젯), 선택과 결과, 인물의 내면, 세계의 독립적 움직임 등. 벤치에서 발롱까지, 80억분의 1, 어나더 레드: 개인 게임 제작과 시스템 설계의 관심 계기.
 
 추가 후보는 필수 분석 대상이 아니며, 현재 목록은 대화에서 제시된 참고 방향이지 연구 결과가 아니다.
 
