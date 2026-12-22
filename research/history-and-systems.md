@@ -18,6 +18,10 @@
 
 사용자가 제안한 참고 영역은 암흑가 조직 간 관계와 바바 야가로 불리는 주인공의 위상이다. 겨울 손님의 실제 강함과 과장된 명성을 구별한다. 공유 공간, 중재, 약속, 소속의 의미를 연구할 수 있으나 영화의 고유한 제도·소품·대사를 그대로 사용하지 않는다. 이번 작업에서 시리즈 전체를 다시 검증하지 않았다.
 
+## 대부 2: 창립 세대와 후계자의 대비
+
+추가 레퍼런스 후보. 창립 세대의 권력 형성과 후계 세대의 권력 유지를 교차해 보여주는 구조에서 영감을 얻는다. 조직의 창립 의도와 후대의 운영 논리가 어떻게 어긋나는지, 인물 간 관계와 과거의 결정이 현재에 어떤 영향을 미치는지를 스타야·숨라크·페펠의 계보에 적용할 수 있다. 원작의 구체적인 사건과 인물을 재현하지 않는다. 별도의 전편 심층 분석은 미수행.
+
 ## 참고문헌 (APA 7)
 
 2K. (2018, February 8). *Sid Meier’s Civilization VI: Rise and Fall available now*. https://newsroom.2k.com/news/sid-meiers-civilizationr-vi-rise-and-fall-available-now
@@ -31,3 +35,5 @@ Tolkien, C. (1977). *The Silmarillion* [Introduction]. The Tolkien Estate. https
 The Tolkien Estate. (n.d.). *Selected further reading*. https://www.tolkienestate.com/selected-further-reading/
 
 John Wick series (2014–2023) — 창작 레퍼런스로 별도 기록. 추가 영화 연구는 추후 필요에 따라 수행.
+
+Coppola, F. F. (Director). (1974). *The Godfather Part II* [Film]. Paramount Pictures.
