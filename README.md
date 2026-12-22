@@ -27,6 +27,7 @@
 
 - [게임 초기 기획안 v0.3](docs/CONCEPT.md)
 - [등장인물 아틀라스 v0.2 — 창작 초안](docs/CHARACTERS.md)
+- [세계관 및 역사 초안 v0.2](docs/WORLD.md)
 - [추가 콘텐츠 구상](docs/AFTER-STORIES.md)
 - [레퍼런스 연구 방향](research/README.md)
 
