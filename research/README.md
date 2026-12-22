@@ -35,3 +35,7 @@ Suzerain, Citizen Sleeper, Disco Elysium, Roadwarden, Football Manager: 선택�
 [캐슬 서사 연구 초안](castle-narrative.md): 공식 소개와 나무위키 미러의 인물·조직·연표를 참고한 1차 탐색 연구. 회차 단위 원문 대조는 아직 수행하지 않았다. 필요한 분석부터 자유롭게 진행하며 폴더와 색인은 자료가 쌓일 때 확장한다.
 
 [캐슬 서사 연구 02](castle-narrative-02.md): 러시아 세계관, 조직의 역사와 공간, 서사 교차 및 초기 주인공 위치 후보를 심화 분석한 2차 탐색. 확정 창작 설정은 아님.
+
+## 추가 레퍼런스 연구
+
+- [역사와 세계 상태의 설계](history-and-systems.md): 문명 VI: Rise and Fall, 실마릴리온의 구조적 분석 및 존 윅 참고 방향. 직접 정독·플레이 기반 심층 연구는 아님.
