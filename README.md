@@ -29,6 +29,7 @@
 - [등장인물 아틀라스 v0.3 — 창작 초안](docs/CHARACTERS.md)
 - [세계관 및 역사 초안 v0.3](docs/WORLD.md)
 - [오프닝 및 챕터 1 기획안: 「얼어붙은 밸브」](docs/CHAPTER-01.md)
+- [시스템 규칙 및 조연 배치 사양서](docs/SYSTEMS.md)
 - [추가 콘텐츠 구상](docs/AFTER-STORIES.md)
 - [레퍼런스 연구 방향](research/README.md)
 
