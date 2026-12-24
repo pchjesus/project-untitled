@@ -81,3 +81,9 @@ Varese, F., Lonsky, J., & Podvysotskiy, Y. (2021). The resilience of the Russian
 김정훈. (2008). 러시아 마피야의 특성과 발전단계에 대한 역사적 고찰. *서양사학연구*, (19), 145–173.
 
 신상철. (2014). 러시아 극동 마피야의 부산지역 수산물 유통관련 범죄활동에 관한 연구. *한국공안행정학회보*, (55), 125–154.
+
+### 오프닝 인용 표기 보완 (2026-12-25)
+
+CHAPTER-01.md의 첫 문장은 직접 번역 인용이 아니라 사적 보호의 등장 및 범죄 조직의 적응에 관한 연구 관점을 재구성한 창작 도입부로 표기한다. Varese (2001)의 출판사 초록은 시장 전환·사적 보호와 국가의 계약 및 재산권 보호 문제를, Varese et al. (2021)의 초록은 국가 탄압·체제 전환에 대한 조직의 적응을 다룬다. 스타야의 식구 문화와 허구의 협정은 이 연구가 실제로 입증한 사실이 아니다.
+
+Varese, F. (2001). *The Russian Mafia: Private protection in a new market economy*. Oxford University Press. https://doi.org/10.1093/019829736X.001.0001
