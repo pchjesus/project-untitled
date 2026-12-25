@@ -87,3 +87,17 @@ Varese, F., Lonsky, J., & Podvysotskiy, Y. (2021). The resilience of the Russian
 CHAPTER-01.md의 첫 문장은 직접 번역 인용이 아니라 사적 보호의 등장 및 범죄 조직의 적응에 관한 연구 관점을 재구성한 창작 도입부로 표기한다. Varese (2001)의 출판사 초록은 시장 전환·사적 보호와 국가의 계약 및 재산권 보호 문제를, Varese et al. (2021)의 초록은 국가 탄압·체제 전환에 대한 조직의 적응을 다룬다. 스타야의 식구 문화와 허구의 협정은 이 연구가 실제로 입증한 사실이 아니다.
 
 Varese, F. (2001). *The Russian Mafia: Private protection in a new market economy*. Oxford University Press. https://doi.org/10.1093/019829736X.001.0001
+
+## 스타크래프트: 교역·조합·정치적 독립과 외부 개입 (2026-12-25)
+
+사용자 추가 레퍼런스. 원작 매뉴얼의 테란 역사(pp. 30–31, 49) 및 블리자드 공식 줄거리 소개에 근거한 구조 탐색이다(전 시리즈 직접 플레이·소설 전수 검토 아님). 매뉴얼 텍스트는 확인했으나 PDF 페이지 이미지 접근은 실패했다.
+
+- 타소니스·모리아·우모자는 고립된 정착지에서 발전하고 재접촉 뒤 교역 관계를 맺지만 정치 통합에는 이해관계 차이가 생긴다. 타소니스 계열은 테란 연합을 세우고 영향력을 확대한다. 모리아 측 경제 세력은 규제·흡수 우려에서 켈모리안 조합을 결성한다. 조합 전쟁 이후 켈모리안은 자율성을 유지하지만 산하 조합 상당수를 잃고, 우모자는 연합의 압력에 대비해 방위 조직을 마련한다. 참고: Blizzard Entertainment (1998), pp. 30–31, 49.
+- 테란 연합의 붕괴와 멩스크의 자치령 성립, 지구의 UED 원정은 기존 질서의 재편·외부 권력의 별개 목적·위기에서의 이해관계 변화를 보여준다. 참고: Blizzard Entertainment (n.d.).
+- UNTITLED 적용: 이미 있는 마야크 선원조합·레치카 상인회·항만청 및 경제 주체는 거래·공동 비용에는 협력하면서도 각자의 운영권과 자율성을 지킬 수 있다. 첫 협정 C안과 균열기의 공동 부담/독립 회계, 검은 겨울 이후 계약 중심 재편, 두 번째 협정의 통합 압력을 검토하는 데 활용한다. 세력 명칭 존속과 실질 권한 상실이 공존할 수 있다는 점도 유용하다. 외부 기관/자본은 자체 목적을 가지며 기존 갈등을 촉발·증폭할 수 있지만 모든 역사를 설계하지 않는다. 특정 세력을 스타야·숨라크·그라니트 또는 바랴그와 일대일 대응시키지 않는다. 새 조합·조직·국가·전쟁을 추가하는 합의가 아니며 실제 적용은 필요한 본편 사건에서만 검토한다.
+
+### 참고문헌 (APA 7)
+
+Blizzard Entertainment. (1998). *StarCraft* [Game manual]. https://ftp.blizzard.com/pub/misc/StarCraft.PDF
+
+Blizzard Entertainment. (n.d.). *StarCraft story primer*. Blizzard News. https://news.blizzard.com/en-gb/article/23331587/starcraft-story-primer
